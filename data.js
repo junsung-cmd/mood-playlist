@@ -58,6 +58,12 @@ const songs = [
   { title: "비", artist: "폴킴", weather: ["rainy"], mood: ["sad", "calm"] },
   { title: "비도 오고 그래서 (Feat. 신용재)", artist: "헤이즈", weather: ["rainy"], mood: ["sad", "calm"] },
   { title: "기억을 걷는 시간", artist: "넬", weather: ["rainy", "cloudy"], mood: ["sad"] },
+  { title: "비가 오는 날엔", artist: "비스트", weather: ["rainy"], mood: ["sad"] },
+  { title: "예뻤어", artist: "DAY6", weather: ["rainy"], mood: ["sad"] },
+  { title: "Rain", artist: "태연", weather: ["rainy"], mood: ["sad", "calm"] },
+  { title: "Umbrella", artist: "Rihanna", weather: ["rainy"], mood: ["happy", "flutter"] },
+  { title: "Singin' in the Rain", artist: "Gene Kelly", weather: ["rainy"], mood: ["happy", "flutter"] },
+  { title: "Fix You", artist: "Coldplay", weather: ["rainy"], mood: ["sad", "calm"] },
   // ---- 눈 오는 날 ----
   { title: "첫 눈", artist: "EXO", weather: ["snowy"], mood: ["flutter", "happy"] },
   { title: "첫눈처럼 너에게 가겠다", artist: "에일리", weather: ["snowy"], mood: ["flutter", "sad"] },
