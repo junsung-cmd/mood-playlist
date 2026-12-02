@@ -47,6 +47,12 @@ const songs = [
   { title: "거리에서", artist: "성시경", weather: ["cloudy"], mood: ["sad", "calm"] },
   { title: "한숨", artist: "이하이", weather: ["cloudy", "rainy"], mood: ["sad", "calm"] },
   { title: "흐린 가을 하늘에 편지를 써", artist: "김광석", weather: ["cloudy"], mood: ["calm", "sad"] },
+  { title: "사건의 지평선", artist: "윤하", weather: ["cloudy"], mood: ["calm", "sad"] },
+  { title: "서른 즈음에", artist: "김광석", weather: ["cloudy"], mood: ["sad", "calm"] },
+  { title: "위잉위잉", artist: "혁오", weather: ["cloudy"], mood: ["calm"] },
+  { title: "오랜 날 오랜 밤", artist: "악동뮤지션", weather: ["cloudy", "snowy"], mood: ["sad"] },
+  { title: "Love wins all", artist: "아이유", weather: ["cloudy", "rainy"], mood: ["sad", "calm"] },
+  { title: "Weekend", artist: "태연", weather: ["sunny", "cloudy"], mood: ["happy"] },
   // ---- 비 오는 날 ----
   { title: "우산 (Feat. 윤하)", artist: "에픽하이", weather: ["rainy"], mood: ["sad", "calm"] },
   { title: "비", artist: "폴킴", weather: ["rainy"], mood: ["sad", "calm"] },
