@@ -68,11 +68,42 @@ const songs = [
   { title: "Beautiful", artist: "크러쉬", weather: ["snowy"], mood: ["calm", "flutter"] },
   { title: "Ditto", artist: "NewJeans", weather: ["snowy", "cloudy"], mood: ["flutter", "calm"] },
   { title: "눈사람", artist: "정승환", weather: ["snowy"], mood: ["sad", "calm"] },
-  { title: "눈의 꽃", artist: "박효신", weather: ["snowy"], mood: ["sad", "calm"] }
+  { title: "눈의 꽃", artist: "박효신", weather: ["snowy"], mood: ["sad", "calm"] },
     { title: "All I Want for Christmas Is You", artist: "Mariah Carey", weather: ["snowy"], mood: ["happy", "flutter"] },
   { title: "미리 메리 크리스마스 (Feat. 천둥)", artist: "아이유", weather: ["snowy"], mood: ["flutter", "happy"] },
   { title: "Last Christmas", artist: "Wham!", weather: ["snowy"], mood: ["flutter", "sad"] },
   { title: "Snowman", artist: "Sia", weather: ["snowy"], mood: ["calm", "flutter"] },
   { title: "눈 (Feat. 이문세)", artist: "자이언티", weather: ["snowy"], mood: ["calm", "sad"] },
   { title: "봄날", artist: "BTS", weather: ["snowy"], mood: ["sad", "calm"] }
+  // ---- 차분한 노래 보강 ----
+  { title: "너의 의미 (Feat. 김창완)", artist: "아이유", weather: ["sunny", "cloudy"], mood: ["calm"] },
+  { title: "Palette (Feat. G-DRAGON)", artist: "아이유", weather: ["sunny"], mood: ["calm"] },
+  { title: "오래된 노래", artist: "스탠딩 에그", weather: ["cloudy"], mood: ["calm", "flutter"] },
+  { title: "나의 사춘기에게", artist: "볼빨간사춘기", weather: ["cloudy"], mood: ["sad", "calm"] },
+  { title: "좋니", artist: "윤종신", weather: ["cloudy", "rainy"], mood: ["sad"] },
+  { title: "꽃길만 걷게 해줄게", artist: "데이브레이크", weather: ["sunny"], mood: ["happy", "flutter"] },
+  { title: "신호등", artist: "이무진", weather: ["sunny"], mood: ["happy", "calm"] },
+  // ---- 신나는 노래 보강 ----
+  { title: "Butter", artist: "BTS", weather: ["sunny"], mood: ["happy"] },
+  { title: "붐바야 (BOOMBAYAH)", artist: "BLACKPINK", weather: ["sunny"], mood: ["happy"] },
+  { title: "Next Level", artist: "aespa", weather: ["sunny", "cloudy"], mood: ["happy"] },
+  { title: "사랑을 했다 (LOVE SCENARIO)", artist: "iKON", weather: ["sunny", "cloudy"], mood: ["happy", "flutter"] },
+  { title: "Celebrity", artist: "아이유", weather: ["sunny"], mood: ["happy"] },
+  { title: "Dance The Night Away", artist: "TWICE", weather: ["sunny"], mood: ["happy", "flutter"] },
+  { title: "강남스타일", artist: "싸이", weather: ["sunny"], mood: ["happy"] },
+  // ---- 해외 팝송 ----
+  { title: "Uptown Funk (Feat. Bruno Mars)", artist: "Mark Ronson", weather: ["sunny"], mood: ["happy"] },
+  { title: "Shape of You", artist: "Ed Sheeran", weather: ["sunny"], mood: ["happy", "flutter"] },
+  { title: "Perfect", artist: "Ed Sheeran", weather: ["snowy"], mood: ["flutter", "calm"] },
+  { title: "Here Comes the Sun", artist: "The Beatles", weather: ["sunny"], mood: ["happy", "calm"] },
+  { title: "Viva La Vida", artist: "Coldplay", weather: ["sunny", "cloudy"], mood: ["flutter"] },
+  { title: "Someone Like You", artist: "Adele", weather: ["rainy", "cloudy"], mood: ["sad"] },
+  { title: "Let It Snow! Let It Snow! Let It Snow!", artist: "Dean Martin", weather: ["snowy"], mood: ["happy", "calm"] },
+  // ---- 드라마 OST ----
+  { title: "Stay With Me", artist: "찬열, 펀치", weather: ["snowy"], mood: ["flutter", "calm"] },
+  { title: "너의 모든 순간", artist: "성시경", weather: ["cloudy", "snowy"], mood: ["flutter", "calm"] },
+  { title: "시작", artist: "가호", weather: ["sunny"], mood: ["happy"] },
+  { title: "사랑인가 봐", artist: "멜로망스", weather: ["sunny"], mood: ["flutter"] },
+  { title: "안녕", artist: "폴킴", weather: ["cloudy", "rainy"], mood: ["sad"] },
+  { title: "사랑은 늘 도망가", artist: "임영웅", weather: ["rainy", "cloudy"], mood: ["sad", "calm"] },
 ];
