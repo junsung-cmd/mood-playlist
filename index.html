@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <!-- 폰에서도 화면 폭에 맞게 보이도록 하는 설정 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>이거 내 노래야🎵</title>
+  <!-- 디자인 파일(CSS) 불러오기 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+
+    <!-- 1) 제목 영역 -->
+    <header class="header">
+      <h1>이거 내 노래야🎵</h1>
+      <p class="subtitle">지금 날씨와 기분을 고르면 어울리는 노래를 골라줄게요</p>
+    </header>
+
+    <!-- 2) 날씨 선택 영역 : data-value 값을 JS가 읽어서 사용 -->
+    <section class="question">
+      <h2>1. 오늘 날씨는 어때요?</h2>
+      <div class="options" id="weather-options">
+        <button type="button" class="option" data-value="sunny">☀️ 맑음</button>
+        <button type="button" class="option" data-value="cloudy">☁️ 흐림</button>
+        <button type="button" class="option" data-value="rainy">🌧️ 비</button>
+        <button type="button" class="option" data-value="snowy">❄️ 눈</button>
+      </div>
+    </section>
+
+    <!-- 3) 기분 선택 영역 -->
+    <section class="question">
+      <h2>2. 지금 기분은요?</h2>
+      <div class="options" id="mood-options">
+        <button type="button" class="option" data-value="happy">😆 신남</button>
+        <button type="button" class="option" data-value="flutter">💗 설렘</button>
+        <button type="button" class="option" data-value="calm">🍵 차분</button>
+        <button type="button" class="option" data-value="sad">😢 우울</button>
+      </div>
+    </section>
+
+    <!-- 4) 추천 버튼 : 날씨와 기분을 둘 다 고르기 전엔 비활성(disabled) -->
+    <button type="button" id="recommend-btn" class="recommend-btn" disabled>
+      플레이리스트 추천받기
+    </button>
+
+    <!-- 5) 결과가 들어갈 빈 자리 : render.js가 여기에 노래 카드를 채워 넣음 -->
+    <section id="result" class="result hidden"></section>
+
+    <footer class="footer">오픈소스 개발과 활용 · 팀 프로젝트</footer>
+  </main>
+
+  <!-- JS 파일 불러오기 (순서 중요: 데이터 → 화면 그리기 → 동작) -->
+  <script src="data.js"></script>
+  <script src="render.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
