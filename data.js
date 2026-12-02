@@ -1,0 +1,54 @@
+// data.js : 노래 데이터 
+// 노래 하나 = { 제목, 가수, 어울리는 날씨들, 어울리는 기분들 }
+// 날씨: sunny(맑음) cloudy(흐림) rainy(비) snowy(눈)
+// 기분: happy(신남) flutter(설렘) calm(차분) sad(우울)
+// 노래를 추가하려면 { ... }, 한 줄을 복사해서 내용만 바꾸면 됨
+// (쉼표, 따옴표 빠뜨리지 않기!)
+// ===============================================
+// 화면에 보여줄 한글 이름표
+const WEATHER_LABELS = {
+  sunny: "☀️ 맑은 날",
+  cloudy: "☁️ 흐린 날",
+  rainy: "🌧️ 비 오는 날",
+  snowy: "❄️ 눈 오는 날"
+};
+const MOOD_LABELS = {
+  happy: "😆 신나는",
+  flutter: "💗 설레는",
+  calm: "🍵 차분한",
+  sad: "😢 우울한"
+};
+// 노래 목록
+const songs = [
+  // ---- 맑은 날 ----
+  { title: "좋은 날", artist: "아이유", weather: ["sunny"], mood: ["happy", "flutter"] },
+  { title: "우주를 줄게", artist: "볼빨간사춘기", weather: ["sunny"], mood: ["flutter", "happy"] },
+  { title: "여행", artist: "볼빨간사춘기", weather: ["sunny"], mood: ["happy"] },
+  { title: "Dynamite", artist: "BTS", weather: ["sunny"], mood: ["happy"] },
+  { title: "한 페이지가 될 수 있게", artist: "DAY6", weather: ["sunny"], mood: ["happy", "flutter"] },
+  { title: "모든 날, 모든 순간", artist: "폴킴", weather: ["sunny", "cloudy"], mood: ["flutter", "calm"] },
+  { title: "봄봄봄", artist: "로이킴", weather: ["sunny"], mood: ["flutter"] },
+  { title: "흔들리는 꽃들 속에서 네 샴푸향이 느껴진거야", artist: "장범준", weather: ["sunny"], mood: ["flutter"] },
+  { title: "Square (2017)", artist: "백예린", weather: ["sunny", "cloudy"], mood: ["calm", "flutter"] },
+  { title: "아무노래", artist: "지코", weather: ["sunny", "cloudy"], mood: ["happy"] },
+  { title: "빨간 맛", artist: "레드벨벳", weather: ["sunny"], mood: ["happy"] },
+  // ---- 흐린 날 ----
+  { title: "밤편지", artist: "아이유", weather: ["cloudy"], mood: ["calm", "flutter"] },
+  { title: "주저하는 연인들을 위해", artist: "잔나비", weather: ["cloudy"], mood: ["calm", "flutter"] },
+  { title: "11:11", artist: "태연", weather: ["cloudy", "rainy"], mood: ["calm", "sad"] },
+  { title: "거리에서", artist: "성시경", weather: ["cloudy"], mood: ["sad", "calm"] },
+  { title: "한숨", artist: "이하이", weather: ["cloudy", "rainy"], mood: ["sad", "calm"] },
+  { title: "흐린 가을 하늘에 편지를 써", artist: "김광석", weather: ["cloudy"], mood: ["calm", "sad"] },
+  // ---- 비 오는 날 ----
+  { title: "우산 (Feat. 윤하)", artist: "에픽하이", weather: ["rainy"], mood: ["sad", "calm"] },
+  { title: "비", artist: "폴킴", weather: ["rainy"], mood: ["sad", "calm"] },
+  { title: "비도 오고 그래서 (Feat. 신용재)", artist: "헤이즈", weather: ["rainy"], mood: ["sad", "calm"] },
+  { title: "기억을 걷는 시간", artist: "넬", weather: ["rainy", "cloudy"], mood: ["sad"] },
+  // ---- 눈 오는 날 ----
+  { title: "첫 눈", artist: "EXO", weather: ["snowy"], mood: ["flutter", "happy"] },
+  { title: "첫눈처럼 너에게 가겠다", artist: "에일리", weather: ["snowy"], mood: ["flutter", "sad"] },
+  { title: "Beautiful", artist: "크러쉬", weather: ["snowy"], mood: ["calm", "flutter"] },
+  { title: "Ditto", artist: "NewJeans", weather: ["snowy", "cloudy"], mood: ["flutter", "calm"] },
+  { title: "눈사람", artist: "정승환", weather: ["snowy"], mood: ["sad", "calm"] },
+  { title: "눈의 꽃", artist: "박효신", weather: ["snowy"], mood: ["sad", "calm"] }
+];
