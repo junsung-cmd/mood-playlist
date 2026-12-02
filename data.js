@@ -71,4 +71,10 @@ const songs = [
   { title: "Ditto", artist: "NewJeans", weather: ["snowy", "cloudy"], mood: ["flutter", "calm"] },
   { title: "눈사람", artist: "정승환", weather: ["snowy"], mood: ["sad", "calm"] },
   { title: "눈의 꽃", artist: "박효신", weather: ["snowy"], mood: ["sad", "calm"] }
+    { title: "All I Want for Christmas Is You", artist: "Mariah Carey", weather: ["snowy"], mood: ["happy", "flutter"] },
+  { title: "미리 메리 크리스마스 (Feat. 천둥)", artist: "아이유", weather: ["snowy"], mood: ["flutter", "happy"] },
+  { title: "Last Christmas", artist: "Wham!", weather: ["snowy"], mood: ["flutter", "sad"] },
+  { title: "Snowman", artist: "Sia", weather: ["snowy"], mood: ["calm", "flutter"] },
+  { title: "눈 (Feat. 이문세)", artist: "자이언티", weather: ["snowy"], mood: ["calm", "sad"] },
+  { title: "봄날", artist: "BTS", weather: ["snowy"], mood: ["sad", "calm"] }
 ];
