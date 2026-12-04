@@ -74,7 +74,7 @@ const songs = [
   { title: "Last Christmas", artist: "Wham!", weather: ["snowy"], mood: ["flutter", "sad"] },
   { title: "Snowman", artist: "Sia", weather: ["snowy"], mood: ["calm", "flutter"] },
   { title: "눈 (Feat. 이문세)", artist: "자이언티", weather: ["snowy"], mood: ["calm", "sad"] },
-  { title: "봄날", artist: "BTS", weather: ["snowy"], mood: ["sad", "calm"] }
+  { title: "봄날", artist: "BTS", weather: ["snowy"], mood: ["sad", "calm"] },
   // ---- 차분한 노래 보강 ----
   { title: "너의 의미 (Feat. 김창완)", artist: "아이유", weather: ["sunny", "cloudy"], mood: ["calm"] },
   { title: "Palette (Feat. G-DRAGON)", artist: "아이유", weather: ["sunny"], mood: ["calm"] },
