@@ -159,3 +159,7 @@ body.weather-snowy  { background: linear-gradient(160deg, #e3f2fd, #ffffff); }
   from { opacity: 0; transform: translateY(16px); }
   to   { opacity: 1; transform: translateY(0); }
 }
+/* 버튼을 누를 때 살짝 눌리는 효과 */
+.recommend-btn { transition: opacity 0.2s, transform 0.1s; }
+.recommend-btn:not(:disabled):active { transform: scale(0.97); }
+.retry-btn:active { transform: scale(0.97); }
