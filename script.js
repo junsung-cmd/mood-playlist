@@ -22,6 +22,9 @@ function setupOptions(containerId, onSelect) {
 
       onSelect(button.dataset.value); // data-value 값 전달
       updateRecommendButton();
+      // 선택을 바꾸면 이전 추천 결과는 숨김 (새 선택과 맞지 않으니까)
+      document.getElementById("result").classList.add("hidden");
+
     });
   });
 }
