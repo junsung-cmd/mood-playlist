@@ -1,0 +1,9 @@
+# 운영체제가 자동으로 만드는 파일
+.DS_Store
+Thumbs.db
+# 코드 편집기 설정 폴더
+.vscode/
+.idea/
+# 라이브러리 설치 폴더, 로그
+node_modules/
+*.log
