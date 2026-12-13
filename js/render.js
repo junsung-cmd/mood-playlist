@@ -22,7 +22,7 @@ function renderResults(list, weather, mood, onRetry) {
     let cards = "";
     list.forEach(function (song, index) {
       cards +=
-        '<li class="song-card">' +
+                '<li class="song-card animate__animated animate__fadeInUp" style="animation-delay: ' + (index * 100) + 'ms">' +
           '<span class="song-number">' + (index + 1) + '</span>' +
           '<div class="song-info">' +
             '<p class="song-title">' + song.title + '</p>' +
